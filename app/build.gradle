@@ -1,0 +1,25 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'watch.pad'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'watch.pad'
+        minSdk 28
+        targetSdk 34
+        versionCode 5
+        versionName '1.4'
+        testInstrumentationRunner 'watch.pad.GestureChecks'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+tasks.register('packageWatch', Copy) {
+    dependsOn 'assembleDebug'
+    from layout.buildDirectory.file('outputs/apk/debug/app-debug.apk')
+    into rootProject.file('dist')
+    rename { 'WatchPad.apk' }
+}

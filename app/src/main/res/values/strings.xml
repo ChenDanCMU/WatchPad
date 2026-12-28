@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">WatchPad</string>
+    <string name="switch_language">中文</string>
+    <string name="devices">Devices</string>
+    <string name="refresh">Refresh</string>
+    <string name="searching">Searching local network…</string>
+    <string name="network_hint">Same Wi-Fi  ·  KDE Connect</string>
+    <string name="manual_host">Enter PC IP</string>
+    <string name="setup_hint">Open KDE Connect on your PC.\nAllow LAN access, then tap Refresh.</string>
+    <string name="host_title">PC IPv4</string>
+    <string name="host_hint">Enter IPv4 address</string>
+    <string name="backspace">Bksp</string>
+    <string name="clear">Clear</string>
+    <string name="save_search">Save and search</string>
+    <string name="invalid_host">Enter a valid PC IPv4 address</string>
+    <string name="host_cleared">IP cleared. Broadcast only.</string>
+    <string name="connected">Connected</string>
+    <string name="available">Available</string>
+    <string name="pairing">Pairing</string>
+    <string name="offline">Offline</string>
+    <string name="connection_error">Connection error</string>
+    <string name="unpair">Unpair</string>
+    <string name="device_id">ID · %1$s</string>
+    <string name="unpair_warning">You will need to pair again to reconnect.</string>
+    <string name="confirm_unpair">Confirm unpair</string>
+    <string name="check_code">Check the code and confirm on PC.</string>
+    <string name="open_pad">Open touchpad</string>
+    <string name="request_pair">Request pairing</string>
+    <string name="search_again">Search again</string>
+    <string name="instant_keys">Send keys instantly</string>
+    <string name="cycle_keys">Switch</string>
+    <string name="edit_text">Edit text</string>
+    <string name="voice">Voice</string>
+    <string name="editor_hint">Tap for system keyboard</string>
+    <string name="space">Space</string>
+    <string name="send">Send</string>
+    <string name="send_notice">Send requested. Check your PC.</string>
+    <string name="offline_target">Offline · %1$s</string>
+    <string name="reconnect">Retry</string>
+    <string name="speech_language">en-US</string>
+    <string name="speech_prompt">Edit after dictation. Tap Send to type on your PC.</string>
+    <string name="speech_unavailable">No voice service. Use the keyboard or keys below.</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="certificate_error">Cannot create watch certificate</string>
+    <string name="listen_error">Cannot open LAN port</string>
+    <string name="vpn_error">Connect Tailscale and check PC IP</string>
+    <string name="network_error">Check your local network</string>
+    <string name="listen_stopped">LAN listener stopped</string>
+    <string name="protocol_error">KDE Connect protocol 8 required</string>
+    <string name="ready_pair">Ready to pair</string>
+    <string name="tls_error">Secure connection failed. Check the certificate.</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="pc_unpaired">PC ended pairing</string>
+    <string name="pair_declined">Pairing declined or canceled</string>
+    <string name="pair_on_watch">Start pairing on the watch</string>
+    <string name="pair_timeout">Pairing timed out</string>
+    <string name="pair_error">Cannot request pairing</string>
+    <string name="unpaired">Unpaired</string>
+    <string name="removed">Local pairing removed</string>
+    <string-array name="key_tabs">
+        <item>Keys</item>
+        <item>Shortcuts</item>
+        <item>F keys</item>
+        <item>ABC</item>
+    </string-array>
+    <string-array name="key_names">
+        <item>Esc</item>
+        <item>↑</item>
+        <item>@string/backspace</item>
+        <item>←</item>
+        <item>↓</item>
+        <item>→</item>
+        <item>Tab</item>
+        <item>@string/space</item>
+        <item>Enter</item>
+        <item>PgUp</item>
+        <item>PgDn</item>
+        <item>Del</item>
+    </string-array>
+    <string-array name="shortcuts">
+        <item>Select all</item>
+        <item>Copy</item>
+        <item>Paste</item>
+        <item>Cut</item>
+        <item>Undo</item>
+        <item>Redo</item>
+        <item>Save</item>
+        <item>Find</item>
+        <item>New tab</item>
+        <item>Close tab</item>
+        <item>Alt+Tab</item>
+        <item>Desktop</item>
+    </string-array>
+</resources>

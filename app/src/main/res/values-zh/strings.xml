@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">腕上触控</string>
+    <string name="switch_language">EN</string>
+    <string name="devices">附近设备</string>
+    <string name="refresh">刷新</string>
+    <string name="searching">正在搜索局域网设备…</string>
+    <string name="network_hint">同一 Wi-Fi  ·  KDE Connect</string>
+    <string name="manual_host">手动指定电脑 IP</string>
+    <string name="setup_hint">在电脑上打开 KDE Connect\n允许局域网访问后点刷新</string>
+    <string name="host_title">电脑 IPv4</string>
+    <string name="host_hint">请输入 IPv4 地址</string>
+    <string name="backspace">退格</string>
+    <string name="clear">清空</string>
+    <string name="save_search">保存并搜索</string>
+    <string name="invalid_host">请输入有效的电脑 IPv4</string>
+    <string name="host_cleared">已清空 IP，仅广播搜索</string>
+    <string name="connected">已连接</string>
+    <string name="available">可配对</string>
+    <string name="pairing">配对中</string>
+    <string name="offline">已离线</string>
+    <string name="connection_error">连接异常</string>
+    <string name="unpair">解除配对</string>
+    <string name="device_id">ID · %1$s</string>
+    <string name="unpair_warning">再次连接时需要重新配对</string>
+    <string name="confirm_unpair">确认解除</string>
+    <string name="check_code">核对配对码，在电脑上确认</string>
+    <string name="open_pad">打开触摸板</string>
+    <string name="request_pair">请求配对</string>
+    <string name="search_again">重新搜索</string>
+    <string name="instant_keys">按键即发</string>
+    <string name="cycle_keys">切换</string>
+    <string name="edit_text">整段编辑</string>
+    <string name="voice">语音</string>
+    <string name="editor_hint">点此使用系统输入法</string>
+    <string name="space">空格</string>
+    <string name="send">发送</string>
+    <string name="send_notice">已请求发送，请核对电脑端</string>
+    <string name="offline_target">离线 · %1$s</string>
+    <string name="reconnect">重连</string>
+    <string name="speech_language">zh-CN</string>
+    <string name="speech_prompt">识别后可编辑，点发送才会输入电脑</string>
+    <string name="speech_unavailable">无语音服务，请用系统输入法或下方按键</string>
+    <string name="reconnecting">正在重连</string>
+    <string name="certificate_error">无法创建手表证书</string>
+    <string name="listen_error">无法监听局域网端口</string>
+    <string name="vpn_error">请连接 Tailscale 并检查电脑 IP</string>
+    <string name="network_error">请检查局域网连接</string>
+    <string name="listen_stopped">监听已中断</string>
+    <string name="protocol_error">需要 KDE Connect 协议 8</string>
+    <string name="ready_pair">可请求配对</string>
+    <string name="tls_error">安全连接失败，请检查证书</string>
+    <string name="disconnected">连接已断开</string>
+    <string name="pc_unpaired">电脑已解除配对</string>
+    <string name="pair_declined">配对被拒绝或取消</string>
+    <string name="pair_on_watch">请从手表发起配对</string>
+    <string name="pair_timeout">配对超时</string>
+    <string name="pair_error">无法请求配对</string>
+    <string name="unpaired">已解除配对</string>
+    <string name="removed">已删除本地配对</string>
+    <string-array name="key_tabs">
+        <item>常用</item>
+        <item>快捷</item>
+        <item>F 键</item>
+        <item>英数</item>
+    </string-array>
+    <string-array name="key_names">
+        <item>Esc</item>
+        <item>↑</item>
+        <item>@string/backspace</item>
+        <item>←</item>
+        <item>↓</item>
+        <item>→</item>
+        <item>Tab</item>
+        <item>@string/space</item>
+        <item>回车</item>
+        <item>PgUp</item>
+        <item>PgDn</item>
+        <item>Del</item>
+    </string-array>
+    <string-array name="shortcuts">
+        <item>全选</item>
+        <item>复制</item>
+        <item>粘贴</item>
+        <item>剪切</item>
+        <item>撤销</item>
+        <item>重做</item>
+        <item>保存</item>
+        <item>查找</item>
+        <item>新标签</item>
+        <item>关标签</item>
+        <item>切窗口</item>
+        <item>桌面</item>
+    </string-array>
+</resources>

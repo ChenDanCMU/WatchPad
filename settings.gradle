@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        google()
+        maven { url = 'https://maven.aliyun.com/repository/public' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories { google(); mavenCentral() }
+}
+rootProject.name = 'WatchPad'
+include ':app'
