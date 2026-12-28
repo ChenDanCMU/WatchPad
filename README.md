@@ -4,7 +4,9 @@
 
 Use an Android watch as a wireless touchpad and keyboard for a computer running [KDE Connect](https://kdeconnect.kde.org/). The watch connects directly to KDE Connect over Wi-Fi or Tailscale. No phone or additional desktop server is required.
 
-[Watch the demo (12 seconds)](demo.mp4) — Move the pointer and scroll a page using a **CD20Max** watch.
+![Moving the pointer and scrolling a page with a CD20Max watch](demo.gif)
+
+**CD20Max** · [Download the original demo (MP4, 12 seconds)](https://raw.githubusercontent.com/ChenDanCMU/WatchPad/main/demo.mp4)
 
 **AI-assisted development:** WatchPad was developed with help from AI coding agents, including GPT-6.3 Astra, DeepSeek V4.1 Flash, and Gemini Neon, among others.
 
@@ -82,7 +84,9 @@ WatchPad uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excl
 
 **腕上触控 WatchPad** 让 Android 手表成为电脑的无线触摸板和键盘。手表通过 Wi-Fi 或 Tailscale 直连电脑上的 [KDE Connect](https://kdeconnect.kde.org/)，无需手机中转或另装电脑端服务。
 
-[观看演示（12 秒）](demo.mp4)：用 **CD20Max** 手表移动电脑指针、滚动网页。
+![用 CD20Max 手表移动电脑指针、滚动网页](demo.gif)
+
+**CD20Max** · [下载原始演示视频（MP4，12 秒）](https://raw.githubusercontent.com/ChenDanCMU/WatchPad/main/demo.mp4)
 
 **AI 辅助开发声明：** 本项目使用了包括但不限于 GPT-6.3 Astra、DeepSeek V4.1 Flash 和 Gemini Neon 在内的 AI 编程智能体辅助开发。
 
