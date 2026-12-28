@@ -4,6 +4,8 @@
 
 Use an Android watch as a wireless touchpad and keyboard for a computer running [KDE Connect](https://kdeconnect.kde.org/). The watch connects directly to KDE Connect over Wi-Fi or Tailscale. No phone or additional desktop server is required.
 
+[Watch the demo (12 seconds)](demo.mp4) — Move the pointer and scroll a page from the watch.
+
 **AI-assisted development:** WatchPad was developed with help from AI coding agents, including GPT-6.3 Astra, DeepSeek V4.1 Flash, and Gemini Neon, among others.
 
 ## Pair a computer
@@ -79,6 +81,8 @@ WatchPad uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excl
 [English](#watchpad) · **简体中文** · [下载 APK · 1.0 beta](https://github.com/ChenDanCMU/WatchPad/releases/download/v1.0-beta/WatchPad-1.0-beta.apk)
 
 **腕上触控 WatchPad** 让 Android 手表成为电脑的无线触摸板和键盘。手表通过 Wi-Fi 或 Tailscale 直连电脑上的 [KDE Connect](https://kdeconnect.kde.org/)，无需手机中转或另装电脑端服务。
+
+[观看演示（12 秒）](demo.mp4)：用手表移动电脑指针、滚动网页。
 
 **AI 辅助开发声明：** 本项目使用了包括但不限于 GPT-6.3 Astra、DeepSeek V4.1 Flash 和 Gemini Neon 在内的 AI 编程智能体辅助开发。
 
