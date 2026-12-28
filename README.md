@@ -70,7 +70,7 @@ The checks use an isolated touchpad and do not send clicks to a computer. Check 
 
 ## License
 
-WatchPad is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE). This source-available license permits commercial use subject to its conditions and exclusions. It is not an OSI-approved open source license. Third-party components retain their own licenses.
+WatchPad uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic, PBC and the other parties it defines. Independent users may choose their own tools for their own non-Anthropic purposes. Third-party components retain their own licenses.
 
 ---
 
@@ -146,4 +146,4 @@ adb uninstall watch.pad.test
 
 ### 项目许可
 
-WatchPad 采用 [MIT + No Capture 许可证（MITNC-1.1）](LICENSE)。该许可证允许符合条款且未被排除的使用者商用。项目源码公开，许可证未获 OSI 开源认证。第三方组件保留各自的许可证。
+WatchPad 采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。第 2 条明确排除 Anthropic, PBC 及该条定义的其他主体。独立用户为自身目的使用本项目且不为 Anthropic 服务时，仍可自行选择工具。第三方组件保留各自的许可证。
