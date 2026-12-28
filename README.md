@@ -68,6 +68,10 @@ adb uninstall watch.pad.test
 
 The checks use an isolated touchpad and do not send clicks to a computer. Check pairing, language switching and desktop input separately on real devices.
 
+## License
+
+WatchPad is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE). This source-available license permits commercial use subject to its conditions and exclusions. It is not an OSI-approved open source license. Third-party components retain their own licenses.
+
 ---
 
 ## 简体中文
@@ -139,3 +143,7 @@ adb uninstall watch.pad.test
 ```
 
 测试使用独立的触摸板视图，不向电脑发送点击。配对、语言切换和桌面端输入效果需另行实测。
+
+### 项目许可
+
+WatchPad 采用 [MIT + No Capture 许可证（MITNC-1.1）](LICENSE)。该许可证允许符合条款且未被排除的使用者商用。项目源码公开，许可证未获 OSI 开源认证。第三方组件保留各自的许可证。
